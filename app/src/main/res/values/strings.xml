@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">DocuScan</string>
+    <string name="hero_title">Scan your documents in seconds</string>
+    <string name="hero_cta">Start Scanning</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_tools">Tools</string>
+    <string name="tab_documents">Documents</string>
+    <string name="tab_history">History</string>
+    <string name="tab_settings">Settings</string>
+</resources>

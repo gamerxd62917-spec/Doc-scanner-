@@ -1,0 +1,8 @@
+{
+  "name": "DocuScan",
+  "description": "Professional PDF Toolkit & Document Scanner with CameraX scanning, perspective crop, image filters, Image-to-PDF, Merge, Split, Compress, ML Kit OCR (English & Hindi), and PDF Reader.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
